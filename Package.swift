@@ -16,8 +16,8 @@ let package = Package(
     .binaryTarget(
       name: "ZeticMLange",
       url:
-        "https://github.com/zetic-ai/ZeticMLangeiOS/releases/download/1.15.0/ZeticMLange.xcframework.zip",
-      checksum: "730e3d73450dcb7ec1821d36950b6f49fe4b743536d1f64309279699d7da041d"
+        "https://github.com/zetic-ai/ZeticMLangeiOS/releases/download/1.15.1/ZeticMLange.xcframework.zip",
+      checksum: "2092ae7714b6d8fe28e4a5373a33fabedc9130ae9eed7304c4b4e4327fb8bca8"
     )
   ]
 )
